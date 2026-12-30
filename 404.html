@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>正在前往 ZANDCLASS（zandclass.org）</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="https://zandclass.org/" />
+    <script>
+      (function () {
+        var path = window.location.pathname || "/";
+        if (path.charAt(0) !== "/") path = "/" + path;
+        var target =
+          "https://zandclass.org" +
+          path +
+          (window.location.search || "") +
+          (window.location.hash || "");
+        window.location.replace(target);
+      })();
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=https://zandclass.org/" />
+    </noscript>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #1b1f21;
+        color: #e6eded;
+        font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif;
+        padding: 24px;
+        text-align: center;
+      }
+      a {
+        color: #cba67c;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>ZANDCLASS 已遷移至主網域，正在為您自動跳轉至對應頁面…</p>
+      <p>
+        若未自動跳轉，請點擊
+        <a id="fallback-link" href="https://zandclass.org/">https://zandclass.org/</a>
+      </p>
+    </main>
+    <script>
+      (function () {
+        var link = document.getElementById("fallback-link");
+        if (!link) return;
+        var path = window.location.pathname || "/";
+        if (path.charAt(0) !== "/") path = "/" + path;
+        var target =
+          "https://zandclass.org" +
+          path +
+          (window.location.search || "") +
+          (window.location.hash || "");
+        link.href = target;
+        link.textContent = target;
+      })();
+    </script>
+  </body>
+</html>

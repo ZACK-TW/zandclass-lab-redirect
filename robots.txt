@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zandclass.org/sitemap.xml
